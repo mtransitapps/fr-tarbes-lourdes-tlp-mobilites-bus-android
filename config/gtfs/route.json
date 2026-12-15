@@ -1,9 +1,50 @@
 {
     "default_route_id_enabled": true,
     "use_route_short_name_for_route_id": true,
+    "route_short_name_to_route_id_configs": [
+        {
+            "route_short_name": "AERO",
+            "route_id": 1051815
+        },
+        {
+            "route_short_name": "NAVI",
+            "route_id": 14012209
+        },
+        {
+            "route_short_name": "NCV",
+            "route_id": 140322
+        },
+        {
+            "route_short_name": "SPEM",
+            "route_id": 19160513
+        },
+        {
+            "route_short_name": "TL",
+            "route_id": 200012
+        }
+    ],
+    "route_id_previous_char_configs": [
+        {
+            "char": "TS",
+            "id_part": 2019
+        }
+    ],
     "default_route_long_name_enabled": true,
+    "route_long_name_cleaners": [
+        {
+            "regex": "^[A-Z0-9]+ - ",
+            "comment": "remove starts with route short name"
+        }
+    ],
     "direction_finder_enabled": true,
     "trip_headsign_remove_via": true,
     "trip_headsign_cleaners": [],
-    "stop_name_cleaners": []
+    "use_stop_id_hash_code": true,
+    "use_stop_id_hash_code_comment": "Use stop ID hash code because shorter stop name",
+    "stop_name_cleaners": [
+        {
+            "regex": " - ",
+            "replacement": ": "
+        }
+    ]
 }
